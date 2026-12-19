@@ -6,3 +6,7 @@
 - Additionally, the script will create a new folder in the same directory where the script is located
     - The folder will be called Spotlight-Images
 - It grabs everything that Windows Spotlight has cached, so you can go through and view and delete the ones you don't want
+- Future improvements:
+    - Currently, this script also grabs promotional images for microsoft products cached by Windows Spotlight. 
+    - An improvement would be to use some sort of image recognition to filter out those images
+    - One way could be via embedding and AI
