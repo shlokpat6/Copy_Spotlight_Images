@@ -4,9 +4,13 @@
 - Nothing needs to be changed from system to system, as it automatically grabs the user's profile name by checking the appropriate system variable
     - This profile name is used to locate the folder where those images are kept
 - Additionally, the script will create a new folder in the same directory where the script is located
-    - The folder will be called Spotlight-Images
-- It grabs everything that Windows Spotlight has cached, so you can go through and view and delete the ones you don't want
+    - The folder will be called Spotlight_Assets
+- It keeps landscape images that are at least 1920x1080
+    - Smaller promo tiles and banner images are not copied
+    - If a smaller image was copied into Spotlight_Assets on an earlier run, it is deleted the next time the script runs
+    - Full-size photos already in that folder are left in place
+- Copy-Spotlight-Assets.bat is what you run. It calls Copy-Spotlight-Assets.ps1, which checks each image's size
 - Future improvements:
-    - Currently, this script also grabs promotional images for microsoft products cached by Windows Spotlight. 
+    - A full-size promotional image can still be copied, because this filter only looks at dimensions
     - An improvement would be to use some sort of image recognition to filter out those images
     - One way could be via embedding and AI
